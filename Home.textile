@@ -25,6 +25,6 @@ Para ello se realizan 10 pruebas que son:
 9.	Realzamos diferentes pruebas de multiplicaciones y comparamos, la última es falsa.
  
 10.	Mostramos la prueba finalizo.
- <pre><code>
+
 ![image](https://github.com/user-attachments/assets/d64dc4ad-d6bc-4b82-9c47-32eea06d8add)
-</code></pre>
+
