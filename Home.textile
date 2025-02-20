@@ -26,6 +26,6 @@ Para ello se realizan 10 pruebas que son:
  
 10.	Mostramos la prueba finalizo.
  
-![image](https://github.com/user-attachments/assets/4965d89c-624c-4c57-ba1c-c455ab33a4fb)
+                                  ![image](https://github.com/user-attachments/assets/4965d89c-624c-4c57-ba1c-c455ab33a4fb)
 
 
