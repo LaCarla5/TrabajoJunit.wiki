@@ -2,7 +2,7 @@
 
 En este Proyecto podremos ver ejemplos de Ejemplos de Pruebas Unitarias realizadas a una calculadora.
 
-![image](https://github.com/user-attachments/assets/b317b9ae-58ee-4282-bb0a-828fcc62999f)
+!https://www.google.com/url?sa=i&url=https%3A%2F%2Fmx.pinterest.com%2Ftorresalvarezximena5%2Finteligente%2F&psig=AOvVaw3yOHUTbtHAN4KKGbXvvpjN&ust=1740154553592000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOixnarT0osDFQAAAAAdAAAAABAE!
 
 
 Para ello se realizan 10 pruebas que son:
