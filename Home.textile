@@ -2,6 +2,9 @@
 
 En este Proyecto podremos ver ejemplos de Ejemplos de Pruebas Unitarias realizadas a una calculadora.
 
+![image](https://github.com/user-attachments/assets/b317b9ae-58ee-4282-bb0a-828fcc62999f)
+
+
 Para ello se realizan 10 pruebas que son:
 
 1.	Mostramos las variables que vamos a usar y lo primero que haremos será un BeforeAll donde mostramos el inicio de la prueba.
