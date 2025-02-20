@@ -25,6 +25,6 @@ Para ello se realizan 10 pruebas que son:
 9.	Realzamos diferentes pruebas de multiplicaciones y comparamos, la última es falsa.
  
 10.	Mostramos la prueba finalizo.
- 
-!https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.europapress.es%2Feconomia%2Fnoticia-cual-origen-evolucion-calculadora-20150217173510.html&psig=AOvVaw2S82oxiz1xrLXayAAKhsgn&ust=1740154300449000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLC_zLXS0osDFQAAAAAdAAAAABAE(Calculadoras)!
-
+ <pre><code>
+![image](https://github.com/user-attachments/assets/d64dc4ad-d6bc-4b82-9c47-32eea06d8add)
+</code></pre>
